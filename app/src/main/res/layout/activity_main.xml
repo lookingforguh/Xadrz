@@ -145,16 +145,16 @@
     </LinearLayout>
 
     <!-- Start Button -->
-    <com.google.android.material.button.MaterialButton
+    <Button
         android:id="@+id/btnStart"
         android:layout_width="match_parent"
         android:layout_height="56dp"
-        android:text="▶  Iniciar Helper"
+        android:text="Iniciar Helper"
         android:textSize="16sp"
         android:textStyle="bold"
+        android:textColor="#FFFFFF"
         android:backgroundTint="#5B8DEF"
         android:layout_marginTop="24dp"
-        app:cornerRadius="12dp"
         app:layout_constraintTop_toBottomOf="@id/cardsContainer"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
