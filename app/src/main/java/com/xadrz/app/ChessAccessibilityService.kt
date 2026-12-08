@@ -47,7 +47,7 @@ class ChessAccessibilityService : AccessibilityService() {
     fun captureScreen(callback: (Bitmap?) -> Unit) {
         try {
             takeScreenshot(
-                TAKE_SCREENSHOT_FULLSCREEN,
+                0, // TAKE_SCREENSHOT_FULLSCREEN
                 mainExecutor,
                 object : TakeScreenshotCallback {
                     override fun onSuccess(screenshot: ScreenshotResult) {
